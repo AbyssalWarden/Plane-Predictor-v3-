@@ -1,0 +1,6 @@
+2025-06-12 13:45:49,592 - INFO - Successfully loaded 262 records from database
+2025-06-12 13:45:49,595 - ERROR - Error getting model performance: no such table: model_performance_new
+2025-06-12 13:45:49,596 - ERROR - Error in prediction calculation: no such table: model_performance_new
+2025-07-22 15:40:40,539 - INFO - Successfully loaded 262 records from database
+2025-07-22 15:40:40,545 - ERROR - Error getting model performance: no such table: model_performance_new
+2025-07-22 15:40:40,546 - ERROR - Error in prediction calculation: no such table: model_performance_new
